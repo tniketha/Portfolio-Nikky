@@ -89,26 +89,28 @@ def build_cv(root: Path, private_reference=None):
 
     section('TECHNICAL SKILLS')
     text('<b>Languages:</b> JavaScript, SQL, Python, Java, C, C++, PHP, MATLAB')
-    text('<b>Frontend:</b> React, Next.js, React Native, Expo, HTML, CSS, Sass, Tailwind CSS')
-    text('<b>Backend &amp; databases:</b> Node.js, Express, REST APIs, PostgreSQL, MongoDB')
-    text('<b>Tools:</b> Git, GitHub, VS Code, Postman, Laragon, Axure RP')
+    text('<b>Frontend &amp; design:</b> React, Next.js, React Native, Expo, HTML, CSS, Sass, Tailwind CSS, UI/UX')
+    text('<b>Backend &amp; databases:</b> Node.js, Express, FastAPI, REST APIs, PostgreSQL, MongoDB, SQLAlchemy')
+    text('<b>Machine learning &amp; tools:</b> Scikit-learn, SVM, SHAP, Git, GitHub, VS Code, Postman, Laragon, Axure RP')
 
     section('PROJECTS')
     story.append(AlignedLine('<b>ShopFlow</b> | Inventory and cash sales', 'Sole developer', body))
     text('JavaScript, Next.js, React, Express, PostgreSQL | '
          '<link href="https://github.com/tniketha/ShopFlow">github.com/tniketha/ShopFlow</link>', 'meta')
-    bullet('Built a shop application to manage products and suppliers, receive stock, complete cash sales, '
-           'and view sales history.')
-    bullet('Receiving a purchase increases stock; checkout checks availability, records the sale, '
-           'and reduces stock while keeping the original product names and prices.')
+    bullet('Built product, supplier, stock-receiving, cash-checkout, and sales-history workflows with role-based access.')
+    bullet('Saved each sale and stock change together, preserving the original product names and prices.')
     story.append(Spacer(1, 4))
     story.append(AlignedLine('<b>Smart Attendance</b> | QR attendance application', 'Sole developer', body))
     text('JavaScript, React Native, Expo, Express, MongoDB | '
          '<link href="https://github.com/tniketha/SmartAttendance">github.com/tniketha/SmartAttendance</link>', 'meta')
-    bullet('Built student and lecturer workflows: lecturers start a module-based class and display a QR code; '
-           'enrolled students scan it to record present or late attendance.')
-    bullet('Prevents duplicate check-ins, records missing students as absent when a class closes, '
-           'and provides semester summaries, attendance history, and lecturer CSV exports.')
+    bullet('Built student and lecturer workflows for active-class QR check-in, attendance review, and module reports.')
+    bullet('Validates enrollment and duplicate check-ins; closing a class records absences and updates semester summaries.')
+
+    story.append(Spacer(1, 4))
+    story.append(AlignedLine('<b>StudentRiskAI</b> | Explainable academic risk dashboard', 'Sole developer', body))
+    text('React, Vite, FastAPI, PostgreSQL, Scikit-learn, SHAP | '
+         '<link href="https://github.com/tniketha/StudentRiskAI">github.com/tniketha/StudentRiskAI</link>', 'meta')
+    bullet('Built a student-record dashboard with SVM risk categories and SHAP explanations using academic inputs.')
 
     section('CERTIFICATES &amp; PARTICIPATION')
     certificates = json.loads((root / 'src/certificates.json').read_text(encoding='utf-8'))

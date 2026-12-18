@@ -1,195 +1,169 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R] >>
 endobj
 4 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (mailto:tn.niketha@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 254.3985 751.4898 348.515 762.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Length 6967 >>
+stream
+0.10 0.10 0.10 rg BT /F2 20.00 Tf 1 0 0 1 194.74 805.89 Tm (NIKETHA THAVANESWARAN) Tj ET
+0.10 0.10 0.10 rg BT /F1 9.50 Tf 1 0 0 1 227.81 790.89 Tm (Computer Science Undergraduate) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.20 Tf 1 0 0 1 187.14 777.89 Tm (Jaffna, Sri Lanka | tn.niketha@gmail.com | +94756819720) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.20 Tf 1 0 0 1 167.05 765.89 Tm (github.com/tniketha | LinkedIn: niketha-thavaneswaran | Portfolio) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.20 Tf 1 0 0 1 40.00 747.89 Tm (PROFILE) Tj ET
+0.45 G .45 w 40 744.89 m 555.28 744.89 l S
+0.10 0.10 0.10 rg BT /F1 9.10 Tf 1 0 0 1 40.00 731.89 Tm (Final-year Computer Science undergraduate with hands-on experience building web and mobile applications using) Tj ET
+0.10 0.10 0.10 rg BT /F1 9.10 Tf 1 0 0 1 40.00 720.49 Tm (  JavaScript, React, Node.js, and databases. Interested in practical problem-solving and creating clear, reliable) Tj ET
+0.10 0.10 0.10 rg BT /F1 9.10 Tf 1 0 0 1 40.00 709.09 Tm (  user workflows.) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.20 Tf 1 0 0 1 40.00 684.69 Tm (EDUCATION) Tj ET
+0.45 G .45 w 40 681.69 m 555.28 681.69 l S
+0.10 0.10 0.10 rg BT /F2 9.00 Tf 1 0 0 1 40.00 668.69 Tm (University of Vavuniya) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.70 Tf 1 0 0 1 516.91 668.69 Tm (2023-2027) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.70 Tf 1 0 0 1 40.00 657.69 Tm (B.Sc. \(Hons\) Computer Science | Final year) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.20 Tf 1 0 0 1 40.00 643.69 Tm (TECHNICAL SKILLS) Tj ET
+0.45 G .45 w 40 640.69 m 555.28 640.69 l S
+0.10 0.10 0.10 rg BT /F1 8.80 Tf 1 0 0 1 40.00 627.69 Tm (Languages: JavaScript, SQL, Python, Java, C, C++, PHP, MATLAB) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.80 Tf 1 0 0 1 40.00 616.69 Tm (Frontend & design: React, Next.js, React Native, Expo, HTML, CSS, Sass, Tailwind CSS, UI/UX) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.80 Tf 1 0 0 1 40.00 605.69 Tm (Backend & databases: Node.js, Express, FastAPI, REST APIs, PostgreSQL, MongoDB, SQLAlchemy) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.80 Tf 1 0 0 1 40.00 594.69 Tm (Machine learning & tools: Scikit-learn, SVM, SHAP, Git, GitHub, VS Code, Postman, Laragon, Axure RP) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.20 Tf 1 0 0 1 40.00 570.69 Tm (PROJECTS) Tj ET
+0.45 G .45 w 40 567.69 m 555.28 567.69 l S
+0.10 0.10 0.10 rg BT /F2 9.40 Tf 1 0 0 1 40.00 554.69 Tm (ShopFlow | Inventory and cash sales) Tj ET
+0.28 0.28 0.28 rg BT /F1 8.20 Tf 1 0 0 1 499.03 554.69 Tm (Sole developer) Tj ET
+0.28 0.28 0.28 rg BT /F1 8.00 Tf 1 0 0 1 40.00 543.69 Tm (JavaScript, Next.js, React, Express, PostgreSQL) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.70 Tf 1 0 0 1 449.64 543.69 Tm (github.com/tniketha/ShopFlow) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.55 Tf 1 0 0 1 45.00 533.69 Tm (- Built product, supplier, stock-receiving, cash-checkout, and sales-history workflows with role-based access.) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.55 Tf 1 0 0 1 45.00 523.69 Tm (- Saved each sale and stock change together, preserving original product names and prices.) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.40 Tf 1 0 0 1 40.00 512.69 Tm (Smart Attendance | QR attendance application) Tj ET
+0.28 0.28 0.28 rg BT /F1 8.20 Tf 1 0 0 1 499.03 512.69 Tm (Sole developer) Tj ET
+0.28 0.28 0.28 rg BT /F1 8.00 Tf 1 0 0 1 40.00 501.69 Tm (JavaScript, React Native, Expo, Express, MongoDB) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.70 Tf 1 0 0 1 423.22 501.69 Tm (github.com/tniketha/SmartAttendance) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.55 Tf 1 0 0 1 45.00 491.69 Tm (- Built student and lecturer workflows for active-class QR check-in, attendance review, and module reports.) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.55 Tf 1 0 0 1 45.00 481.69 Tm (- Validates enrollment and duplicate check-ins; class closure records absences and updates semester summaries.) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.40 Tf 1 0 0 1 40.00 470.69 Tm (StudentRiskAI | Explainable academic risk dashboard) Tj ET
+0.28 0.28 0.28 rg BT /F1 8.20 Tf 1 0 0 1 499.03 470.69 Tm (Sole developer) Tj ET
+0.28 0.28 0.28 rg BT /F1 8.00 Tf 1 0 0 1 40.00 459.69 Tm (React, Vite, FastAPI, PostgreSQL, Scikit-learn, SHAP) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.70 Tf 1 0 0 1 430.77 459.69 Tm (github.com/tniketha/StudentRiskAI) Tj ET
+0.10 0.10 0.10 rg BT /F1 8.55 Tf 1 0 0 1 45.00 449.69 Tm (- Built a student-record dashboard with SVM risk categories and SHAP explanations using academic inputs.) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.20 Tf 1 0 0 1 40.00 425.69 Tm (CERTIFICATES & PARTICIPATION) Tj ET
+0.45 G .45 w 40 422.69 m 555.28 422.69 l S
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 40.00 409.69 Tm (C Intermediate) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 40.00 399.69 Tm (Sololearn | Feb 2026) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 303.00 409.69 Tm (Introduction to SQL) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 303.00 399.69 Tm (Sololearn | Jan 2026) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 40.00 390.69 Tm (Tech for Everyone) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 40.00 380.69 Tm (Sololearn | Feb 2026) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 303.00 390.69 Tm (IEEEXtreme 19.0) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 303.00 380.69 Tm (IEEE | Oct 2025) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 40.00 371.69 Tm (Introduction to C) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 40.00 361.69 Tm (Sololearn | Feb 2026) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 303.00 371.69 Tm (Trailblazers '24) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 303.00 361.69 Tm (AIESEC in University of Peradeniya | Dec 2024) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 40.00 352.69 Tm (SQL Intermediate) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 40.00 342.69 Tm (Sololearn | Feb 2026) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.60 Tf 1 0 0 1 303.00 352.69 Tm (IEEEXtreme 18.0) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.30 Tf 1 0 0 1 303.00 342.69 Tm (IEEE | Oct 2024) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.20 Tf 1 0 0 1 40.00 320.69 Tm (COMMUNITY INVOLVEMENT) Tj ET
+0.45 G .45 w 40 317.69 m 555.28 317.69 l S
+0.28 0.28 0.28 rg BT /F1 8.50 Tf 1 0 0 1 40.00 304.69 Tm (AIESEC - Member | IEEE - Member | Zero Plastic, University of Vavuniya - Member) Tj ET
+0.10 0.10 0.10 rg BT /F2 9.20 Tf 1 0 0 1 40.00 290.69 Tm (REFERENCES) Tj ET
+0.45 G .45 w 40 287.69 m 555.28 287.69 l S
+0.10 0.10 0.10 rg BT /F2 8.10 Tf 1 0 0 1 40.00 274.69 Tm (Dr. R. Nagulan | Senior Lecturer Gr.I) Tj ET
+0.28 0.28 0.28 rg BT /F1 6.70 Tf 1 0 0 1 40.00 264.69 Tm (B.Sc. \(Jaffna\), M.Sc. in Computer Science \(Peradeniya\), Ph.D. in Medical) Tj ET
+0.28 0.28 0.28 rg BT /F1 6.70 Tf 1 0 0 1 40.00 256.69 Tm (Image Computing \(Kent, UK\)) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.00 Tf 1 0 0 1 40.00 248.69 Tm (+94 71 107 1289 | nagulanr@vau.ac.lk) Tj ET
+0.10 0.10 0.10 rg BT /F2 8.10 Tf 1 0 0 1 302.00 274.69 Tm (Mr. T. Jeyamugan | Senior Lecturer Gr.I) Tj ET
+0.28 0.28 0.28 rg BT /F1 6.70 Tf 1 0 0 1 302.00 264.69 Tm (B.Sc. \(Hons\) \(AMC\) \(Jaffna\), M.Sc. \(Moratuwa\)) Tj ET
+0.28 0.28 0.28 rg BT /F1 7.00 Tf 1 0 0 1 302.00 256.69 Tm (+94 77 384 1062 | tjeyamugan@vau.ac.lk) Tj ET
+endstream
 endobj
 5 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (tel:+94756819720)
->> /Border [ 0 0 0 ] /Rect [ 356.267 751.4898 419.917 762.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/tniketha)
->> /Border [ 0 0 0 ] /Rect [ 161.574 738.4898 243.9485 749.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 7 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/niketha-thavaneswaran/)
->> /Border [ 0 0 0 ] /Rect [ 251.7005 738.4898 391.1035 749.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [40.00 774.89 255.00 786.89] /Border [0 0 0] /A << /S /URI /URI (mailto:tn.niketha@gmail.com) >> >>
 endobj
 8 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/)
->> /Border [ 0 0 0 ] /Rect [ 398.8555 738.4898 433.7015 749.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [340.00 774.89 535.00 786.89] /Border [0 0 0] /A << /S /URI /URI (tel:+94756819720) >> >>
 endobj
 9 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/tniketha/ShopFlow)
->> /Border [ 0 0 0 ] /Rect [ 259.1325 484.8898 386.385 496.2898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [90.00 762.89 192.00 774.89] /Border [0 0 0] /A << /S /URI /URI (https://github.com/tniketha) >> >>
 endobj
 10 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/tniketha/SmartAttendance)
->> /Border [ 0 0 0 ] /Rect [ 271.8055 397.8898 430.218 409.2898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [220.00 762.89 389.00 774.89] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/niketha-thavaneswaran/) >> >>
 endobj
 11 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-c-intermediate-2026-02-05.pdf)
->> /Border [ 0 0 0 ] /Rect [ 46 301.4898 111.987 312.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [410.00 762.89 505.00 774.89] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/) >> >>
 endobj
 12 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-introduction-to-sql-2026-01-30.pdf)
->> /Border [ 0 0 0 ] /Rect [ 311.6378 301.4898 400.8333 312.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [449.64 541.69 555.28 553.39] /Border [0 0 0] /A << /S /URI /URI (https://github.com/tniketha/ShopFlow) >> >>
 endobj
 13 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-tech-for-everyone-2026-02-05.pdf)
->> /Border [ 0 0 0 ] /Rect [ 46 272.4898 128.8875 283.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [423.22 499.69 555.28 511.39] /Border [0 0 0] /A << /S /URI /URI (https://github.com/tniketha/SmartAttendance) >> >>
 endobj
 14 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-ieee-ieeextreme-19-participation-2025-10-25.pdf)
->> /Border [ 0 0 0 ] /Rect [ 311.6378 272.4898 386.6213 283.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [430.77 457.69 555.28 469.39] /Border [0 0 0] /A << /S /URI /URI (https://github.com/tniketha/StudentRiskAI) >> >>
 endobj
 15 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-introduction-to-c-2026-02-04.pdf)
->> /Border [ 0 0 0 ] /Rect [ 46 243.4898 122.5225 254.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [40.00 407.69 99.00 420.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-c-intermediate-2026-02-05.pdf) >> >>
 endobj
 16 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-aiesec-trailblazers-24-participation-2024-12-07.jpg)
->> /Border [ 0 0 0 ] /Rect [ 311.6378 243.4898 379.9048 254.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [303.00 407.69 383.07 420.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-introduction-to-sql-2026-01-30.pdf) >> >>
 endobj
 17 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-sql-intermediate-2026-02-01.pdf)
->> /Border [ 0 0 0 ] /Rect [ 46 214.4898 124.66 225.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [40.00 388.69 111.64 401.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-tech-for-everyone-2026-02-05.pdf) >> >>
 endobj
 18 0 obj
-<<
-/A <<
-/S /URI /Type /Action /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-ieee-ieeextreme-18-participation-2024-10-26.pdf)
->> /Border [ 0 0 0 ] /Rect [ 311.6378 214.4898 386.6213 225.8898 ] /Subtype /Link /Type /Annot
->>
+<< /Type /Annot /Subtype /Link /Rect [303.00 388.69 366.21 401.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-ieee-ieeextreme-19-participation-2025-10-25.pdf) >> >>
 endobj
 19 0 obj
-<<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
-  14 0 R 15 0 R 16 0 R 17 0 R 18 0 R ] /Contents 23 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 22 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
->>
+<< /Type /Annot /Subtype /Link /Rect [40.00 369.69 111.64 382.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-introduction-to-c-2026-02-04.pdf) >> >>
 endobj
 20 0 obj
-<<
-/PageMode /UseNone /Pages 22 0 R /Type /Catalog
->>
+<< /Type /Annot /Subtype /Link /Rect [303.00 369.69 370.42 382.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-aiesec-trailblazers-24-participation-2024-12-07.jpg) >> >>
 endobj
 21 0 obj
-<<
-/Author (tniketha) /CreationDate (D:20261027222133+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261027222133+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Computer Science curriculum vitae) /Title (Niketha Thavaneswaran - Curriculum Vitae) /Trapped /False
->>
+<< /Type /Annot /Subtype /Link /Rect [40.00 350.69 107.42 363.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-sololearn-sql-intermediate-2026-02-01.pdf) >> >>
 endobj
 22 0 obj
-<<
-/Count 1 /Kids [ 19 0 R ] /Type /Pages
->>
-endobj
-23 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2656
->>
-stream
-Gb!;f>C5'd'#)\qR&aN("kVp)^RL8sV]c41_9F$mg^%*b2oaj@D.rXbO5H)E_%:RT`p(rh&e;?$c+GiYkET!MAGf<q=+:_L_1QqJ$7IBKGG+/_%UKZNn*I56A_g6C_6Oft[N-<Z^`/I'aGOKEiB*['@;j;3!:4H\SZAFGSZAXOg9Do+f5/+e"je*.5IoW^)t<<n4`JIACld;&2rK)fmiTp1CPt*!`h.[k9]IMe;C/*B%,I5gB67Al[OILd3L40VNU*hE,"jA?YohEHVskuB.%bMmA0e!U/,,YsC8N/@bWKKqU,nHLf]t^h0RC9X:1<!nc_,8Hmd=Q4KJ="28)ejsO-&,I87O(YmqFg-Ino/PN$P%?M`]Z?D]RXh9NuKf<SfaCB?X5.2!]Ju.>DA8qG6lB%F\H<&[oDHfB+.lh$`7i)Kb$6YeK#3^En_NZ6GgW#H`c?Vfs[!g!7@<D+ED\XI#`JHB;0eiTU-4gN,:X*$<Ujo\GTiXRPZ.R=rK>^S?j&ESc!OL9*rr7Ld+#0Rh`@BrU3sIai]@e?!?*P,tWDp?\oSE=p29C->D1iQ;#=b4>^9(eC$V3(R4(#5W1&H-pGkKi&E$;cqERi-h!!8Jk;IMa\?V,RmnHCp9)o6*is9^VV+SI3(#h-B'ACnSQ&C.Xb$[GrGaqab1orOe<Yg>r5,e!+?9DNfC=,#X>Rc7-C\*78)%)Gg,=ba2BW[KO-Mp,<%TA6@u<_9@1]oj7da0>:!0I(es%gYWnO9meN2EgZr/VWX$KKeW`.a<pFF4Tj3pO?fH#rGnQtb_!^-8/@.<`+=FkOFF.M94U*=?/m6Jci`0.3>52RoaC29gg7Ufte31TS>':f+Up2ShD;u6Bs7X^dH1_I=X913C.MG*sO^1b7jggr*6+>>2_>$s<f,IeND.'V,lUaF\Q:kL(XY*dS:j*UU<>;Nldu6t7nih8j*.Z$MWJj(9RP9+[B.Rr_2k&+0hm[OolK,5VrO1<nJ#Ga9"\G8^?Z:`n('hl2hbYHoQKAmKItn&Ffoe80rO-*.\FfX];J/*]k=C2a4OaD4&6TOI<B=U=)hS[>^ILNHD`a7Kk0oXBd<t"niKZLuTKVZ$a!"+(.AqHUqCJ5DoBKFkou=jY/37P<`t6.=0:1@f#rc@a^B#pfSJ+\m*f?,[aJegAN)LQ&.udTP7b8hIY2#%=*GYiA@m*alGK`rd:[6!DK.rn%`<DRd,@Pi8WkY?Lb4n>$f1@`MKL@YB^%-27jgHd%k,,YI)2a3"/nr7#qeRcV\]s[@U14l046qSf7BN$Rc[,.gX:TOh\'GhdH+'2I>NL6#M8.f_s$T'8L3^phTtGTjjgaED</%uMO+d]7=EKeF;>*X7C<mS",j7a$E'h\IB.I!hTb2q$:QmntP"`5K`R4laI>ZM]8]pu.-6OjtLn`2Nj]N`oQQb2%e&\`1/5/H8<_>k&(&76Tg*h/.(X0,)\3E@[7U[m51D4taa<0?dW.3.![.o1H/[<q>PkM'LEqgI^&kHXl8#lWJ;oF"2`>5l39WSKe.:%`a`=n2cdp*!WUB<6=diq0f*b#Z;_,fB$H[&2,?CA(\KW!0l72[JOk)M4Kk7NemMfN/'^JU>P1@UR-l^5E>daqY5<-+C^`'GM@,`H=r^[5P_-nIrr!/k,H"![$.-nS&LeG%^5@VU`&,e1u,ZA>rBp;5f+Tc>Uac!do6#aS/HKK`"p5CgbD71fuP/6316IJG.C0GSD,b\%L^$Tf2\8?DZ3Bj<YC2-p#p!?Q9mbe4Ik@NNsLd99tKm!*=f-Mag_()qk?P8oM2N5gZdJ[$<%A5aD.]U!!1'-rQjcG_C>a#Z#sljWK?4!IeYNTP\S46%9bS\fVTc$Gh)''#TnZAq$;\ehjto\;/.q-b5WG.PT[mS@MR?/A>'M7urZE`[:1UBp6q[d7j>bMXcR1o[Y8Fi1XfI:Io(8t)ImBF-<P*8B1R&D$2\WOCLD'^l3]LV'#\A)nIB>>oS]KUY-c+57UVdfjHRM+t!PC^JGpW3U006s^UD;9cD=n%7sXMIRL24--N\eU&mX:i*iKJLffU8d&ZYe`XNH@X_JQ]C&OG#'WV$mZR,G(B:,U5MLYq/%i!t6Kh_,rE%.(mViY/noMJ\O/(`&XCS"H/df`"#hLI1&.#$T"#TDU#agdKWir&mSR7Q]ch?6a?"qkcHlg>I^a(-('p@YHWr?8lgKf$iG+,YMJNT`u@.asN`2V?Ko`Zai75jAU9a4fWc.]E6MsOeX#+k5Z0;&BYDCTlLr$.+6`Nj8Bhs4PAqd0P5n))J4gg'SkgqGl>WYCSI,ZE0+T45t)Y"l-r:9FZMYSX<R4jBW'I6+!nepN,jn'^t1:sNI)dMCe+S;s*1S8J-q&9PJ6Za,^?iJu\Za0".`<&D4i__MDg[9TK@53EQ;,[B;'ZY4cGICN',7]o)jdG$2U5'!W,l)ece]mXU<C_!J&s)W/V#1q],Pq[Z5BQ`(^OgA^]S4Vmhb<D)\3/d1L`GSoMS6/><2Ep*Z#ug-<m@,StSG\2k12HIFXeULp:_kq7FqE`E#QXmG8MZ.t;KQ8WNc"1-3BYgCbEfk)62HrkSci-eJ]tH79dsPo[DI3.Q?h4upH/3J@F!XdqM^Up>ES2ilXp+S[Qq0A6k/8J,G\[*Gb,='SG`uK&*$d~>endstream
+<< /Type /Annot /Subtype /Link /Rect [303.00 350.69 366.21 363.29] /Border [0 0 0] /A << /S /URI /URI (https://tniketha.github.io/Portfolio-Nikky/certificates/niketha-thavaneswaran-ieee-ieeextreme-18-participation-2024-10-26.pdf) >> >>
 endobj
 xref
-0 24
+0 23
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000499 00000 n 
-0000000665 00000 n 
-0000000843 00000 n 
-0000001045 00000 n 
-0000001240 00000 n 
-0000001427 00000 n 
-0000001622 00000 n 
-0000001885 00000 n 
-0000002160 00000 n 
-0000002427 00000 n 
-0000002705 00000 n 
-0000002972 00000 n 
-0000003254 00000 n 
-0000003518 00000 n 
-0000003796 00000 n 
-0000004116 00000 n 
-0000004186 00000 n 
-0000004507 00000 n 
-0000004568 00000 n 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000382 00000 n 
+0000007400 00000 n 
+0000007497 00000 n 
+0000007599 00000 n 
+0000007751 00000 n 
+0000007893 00000 n 
+0000008045 00000 n 
+0000008222 00000 n 
+0000008392 00000 n 
+0000008555 00000 n 
+0000008725 00000 n 
+0000008893 00000 n 
+0000009135 00000 n 
+0000009384 00000 n 
+0000009630 00000 n 
+0000009882 00000 n 
+0000010128 00000 n 
+0000010384 00000 n 
+0000010629 00000 n 
 trailer
-<<
-/ID 
-[<acfa13059ac1687ee2546522d1ae0ff8><acfa13059ac1687ee2546522d1ae0ff8>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 21 0 R
-/Root 20 0 R
-/Size 24
->>
+<< /Size 23 /Root 1 0 R /Info << /Title (Niketha Thavaneswaran - Curriculum Vitae) /Author (tniketha) /Subject (Computer Science curriculum vitae) >> >>
 startxref
-7316
+10881
 %%EOF
