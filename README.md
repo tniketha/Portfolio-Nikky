@@ -18,9 +18,9 @@ Create a production build with `npm run build`. Preview that build with `npm run
 - Dark and blueprint themes; optional sound; motion pause and system reduced-motion support.
 - Accessible terminal dialog (`Ctrl/Cmd + K`): `help`, `cat about.txt`, `ls projects`, `skills`, `contact`, `theme`, `clear`, and `exit`.
 - Live public GitHub repository and follower counts, with a graceful unavailable state.
-- Smart Attendance and ShopFlow case studies with repository-backed features, engineering decisions, and direct source links.
-- Interactive screenshot galleries with all current application screens (nine for Smart Attendance and eight for ShopFlow), full-size image links, and desktop/mobile views.
-- One-page CV with education, technical skills, concise project workflows, all eight clickable certificates in two columns, memberships, and a reference listed line by line.
+- Smart Attendance, ShopFlow, and StudentRiskAI case studies with repository-backed features, engineering decisions, and direct source links.
+- Interactive screenshot galleries with nine Smart Attendance screens and eight ShopFlow screens, plus a themed system overview for StudentRiskAI.
+- One-page CV with education, technical skills, all three projects, eight clickable certificates, memberships, and two references.
 - Filterable certificate cards with confirmed issuers, dates, credential IDs, team names, and original documents.
 - Contact form that prepares an email draft. It does not send messages or claim delivery.
 
@@ -28,7 +28,7 @@ Create a production build with `npm run build`. Preview that build with `npm run
 
 Project descriptions and the email address are in `src/data.ts`. Project galleries and case studies are in `src/Work.tsx` and `src/work.css`; other sections are in `src/Sections.tsx`; global controls are in `src/App.tsx`. The 3D scene is in `src/Scene.tsx` and styling is in `src/style.css`.
 
-The profile card uses a typographic monogram. Both projects identify `tniketha` as their sole developer and author. Screenshots in `public/projects/` are copied from the project repositories and use fictional demonstration data; mobile images show responsive web layouts. Source provenance is recorded in `public/projects/README.md`. Repository links lead to source code.
+The profile card uses a typographic monogram. All three projects identify `tniketha` as their sole developer and author. Screenshots in `public/projects/` are copied from the project repositories and use fictional demonstration data; mobile images show responsive web layouts. Source provenance is recorded in `public/projects/README.md`. Repository links lead to source code.
 
 Certificate records are shared by the portfolio and CV in `src/certificates.json`. Renamed originals are in `public/certificates/`; the source files supplied by the owner are preserved. Course completions and participation are labeled separately.
 

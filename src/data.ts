@@ -135,7 +135,7 @@ export const projects: Project[] = [
         "caption": "Sign in · Use an email or institutional ID."
       }
     ],
-    "scope": "An undergraduate demonstration built with React Native and Expo, with web, Android, and iOS development targets. These are current browser captures using fictional university records. QR check-in is available only during an active class and does not prove physical presence.",
+    "scope": "An undergraduate demonstration built with React Native and Expo for web, Android, and iOS. The repository includes Docker-based web and API deployment, local development instructions, and workflow tests. Screens show fictional university records. QR check-in is available only during an active class and does not prove physical presence.",
     "repository": "https://github.com/tniketha/SmartAttendance"
   },
   {
@@ -181,8 +181,12 @@ export const projects: Project[] = [
         "description": "Prices use integer LKR cents, with decimal input parsed as text. Completed sales retain the product names and prices used at checkout, even when the catalogue changes."
       },
       {
-        "title": "Keep database changes traceable.",
-        "description": "Numbered SQL migrations record checksums and skip previously applied files. Database constraints protect stock, money, and store relationships; migration tests check that existing store records are preserved."
+        "title": "Protect each checkout as one operation.",
+        "description": "A parameterized SQL transaction saves the sale and stock changes together. Checkout locks products, checks availability, and uses a saved request key to prevent duplicate sales on retry."
+      },
+      {
+        "title": "Keep store access scoped.",
+        "description": "Hashed passwords, session cookies, CSRF checks, role permissions, and store-filtered queries protect account and transaction workflows. Numbered SQL migrations and database constraints keep changes traceable."
       }
     ],
     "architecture": [
@@ -249,8 +253,70 @@ export const projects: Project[] = [
         "caption": "Sign in · Access the store workspace with your account."
       }
     ],
-    "scope": "A local full-stack project supporting cash payments and whole-unit stock. Screenshots show fictional Ceylon Corner store records. The source includes fresh-database setup helpers and unit and PostgreSQL integration tests.",
+    "scope": "A full-stack shop application for cash payments and whole-unit stock. Screenshots show fictional Ceylon Corner records. The repository includes Windows setup scripts, SQL migrations, unit tests, PostgreSQL integration tests, and CI checks.",
     "repository": "https://github.com/tniketha/ShopFlow"
+  },
+  {
+    "title": "StudentRiskAI",
+    "subtitle": "Identify academic risk. Make each prediction easier to understand.",
+    "category": "Education · Explainable machine learning",
+    "type": "FULL-STACK ACADEMIC RISK PREDICTION",
+    "kind": "student-risk-ai",
+    "author": "tniketha",
+    "stack": [
+      "JavaScript",
+      "React",
+      "Vite",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Scikit-learn",
+      "SVM",
+      "SHAP",
+      "Docker"
+    ],
+    "description": "A web application for teachers and administrators to manage student records, view academic risk categories, and review SHAP explanations for model predictions.",
+    "problem": "Reviewing student records manually can make it difficult to spot patterns across a class. StudentRiskAI organizes student information and presents model-based risk estimates with contributing factors for further review.",
+    "highlights": [
+      "High, medium & low risk categories",
+      "Student records & risk dashboard",
+      "SHAP prediction explanations"
+    ],
+    "features": [
+      "Teacher and administrator authentication with protected student-record endpoints",
+      "Create, view, update, and remove student records through a FastAPI service",
+      "Predict low, medium, or high academic risk from first- and second-period grades, study time, and previous failures",
+      "Review SHAP-based estimates of which input features influenced an individual prediction",
+      "Use a React and Vite dashboard connected to PostgreSQL through SQLAlchemy"
+    ],
+    "decisions": [
+      {
+        "title": "Keep prediction inputs separate from outcome labels.",
+        "description": "The model uses G1, G2, studytime, and failures as inputs. G3 creates the training risk categories and is not included as a prediction feature."
+      },
+      {
+        "title": "Show model explanations as estimates.",
+        "description": "SHAP KernelExplainer estimates how input features influence a prediction. These influences help explain model behavior and do not establish the cause of a student's outcome."
+      }
+    ],
+    "architecture": [
+      {
+        "name": "React + Vite",
+        "role": "Teacher and administrator dashboard"
+      },
+      {
+        "name": "FastAPI + SQLAlchemy",
+        "role": "Protected API and student records"
+      },
+      {
+        "name": "PostgreSQL + SVM / SHAP",
+        "role": "Stored records, risk prediction and explanations"
+      }
+    ],
+    "screenshots": [],
+    "scope": "An undergraduate project under development. The model uses the student performance dataset and derives its three risk labels from final grades; its predictions are demonstration decision-support estimates, not validated judgments about individual students.",
+    "repository": "https://github.com/tniketha/StudentRiskAI"
   }
 ];
 

@@ -41,6 +41,23 @@
 .gallery-arrows button { display: grid; place-items: center; min-width: 36px; min-height: 36px; background: var(--panel); color: var(--gold); border: 1px solid var(--border); cursor: pointer; }
 .gallery-arrows button:hover { border-color: var(--gold); }
 .project-gallery .gallery-note { font: 10px/1.8 var(--mono); color: var(--muted); margin: 0; padding: 0 14px 14px; }
+.project-overview { display: flex; flex-direction: column; }
+.overview-status { color: var(--gold); }
+.overview-content { flex: 1; min-height: 0; padding: clamp(18px, 3vw, 30px); display: flex; flex-direction: column; justify-content: center; background: radial-gradient(ellipse at 95% 5%, color-mix(in srgb, var(--gold) 10%, transparent), transparent 45%), var(--bg); }
+.overview-content > .eyebrow { font: 9px var(--mono); letter-spacing: 1px; color: var(--gold); margin: 0 0 10px; }
+.overview-content h4 { font: 500 clamp(22px, 2.2vw, 32px)/1.2 var(--serif); color: var(--ink); margin: 0; }
+.overview-content h4 span { color: var(--gold); }
+.overview-content > p:not(.eyebrow) { color: var(--muted); font-size: 11px; line-height: 1.6; margin: 9px 0 15px; }
+.overview-risk-levels { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 15px; }
+.overview-risk-levels span { padding: 6px 8px; border: 1px solid var(--border); color: var(--muted); font: 8px var(--mono); letter-spacing: .3px; }
+.overview-risk-levels span:first-child { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 45%, var(--border)); }
+.overview-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--border); }
+.overview-flow > div { min-width: 0; padding: 9px; display: flex; flex-direction: column; gap: 5px; }
+.overview-flow > div + div { border-left: 1px solid var(--border); }
+.overview-flow small { color: var(--gold); font: 8px var(--mono); }
+.overview-flow strong { color: var(--ink); font: 9px var(--mono); overflow-wrap: anywhere; }
+.overview-flow span { color: var(--muted); font-size: 8px; line-height: 1.4; }
+.project-overview .gallery-note { padding-top: 10px; border-top: 1px solid var(--border); }
 .project-gallery button:focus-visible, .project-gallery a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .work-next-step { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding-top: 30px; }
 .work-next-step > span { color: var(--muted); font-size: 14px; }
@@ -116,6 +133,8 @@
  .case-study-detail .gallery-navigation { flex-wrap: wrap; }
  .case-study-detail .gallery-stage { aspect-ratio: 4 / 3; }
  .case-study-architecture { grid-template-columns: 1fr; }
+ .overview-flow > div { padding: 10px 7px; }
+ .overview-flow strong { font-size: 8px; }
  .case-study-architecture > div + div { border-left: 0; border-top: 1px solid var(--border); }
  .case-study-architecture svg { right: 20px; top: auto; bottom: -9px; transform: rotate(90deg); }
  .case-study-decisions { grid-template-columns: 1fr; gap: 20px; }
