@@ -40,20 +40,20 @@ def build_cv(root: Path, private_reference=None):
     reference = private_reference or (
         json.loads(reference_file.read_text(encoding='utf-8')) if reference_file.is_file() else None
     )
-    body = ParagraphStyle('Body', fontName='Helvetica', fontSize=10, leading=12,
+    body = ParagraphStyle('Body', fontName='Helvetica', fontSize=10.5, leading=13,
                           textColor=colors.HexColor('#171717'), spaceAfter=2)
     styles = {
         'body': body,
         'name': ParagraphStyle('Name', parent=body, fontName='Helvetica-Bold', fontSize=22,
                                leading=26, alignment=TA_CENTER, spaceAfter=3),
         'role': ParagraphStyle('Role', parent=body, alignment=TA_CENTER, spaceAfter=3),
-        'contact': ParagraphStyle('Contact', parent=body, fontSize=9.5, leading=12,
+        'contact': ParagraphStyle('Contact', parent=body, fontSize=10, leading=13,
                                   alignment=TA_CENTER, spaceAfter=1),
         'heading': ParagraphStyle('Heading', parent=body, fontName='Helvetica-Bold',
                                   spaceBefore=5, spaceAfter=2, keepWithNext=True),
-        'meta': ParagraphStyle('Meta', parent=body, fontSize=9, leading=11,
+        'meta': ParagraphStyle('Meta', parent=body, fontSize=9.5, leading=11,
                                textColor=colors.HexColor('#444444'), spaceAfter=2),
-        'certificate': ParagraphStyle('Certificate', parent=body, fontSize=9, leading=10.5,
+        'certificate': ParagraphStyle('Certificate', parent=body, fontSize=9.5, leading=11.5,
                                       spaceAfter=0),
         'bullet': ParagraphStyle('Bullet', parent=body, leftIndent=10, bulletIndent=0,
                                  spaceAfter=2),
@@ -165,8 +165,8 @@ def build_cv(root: Path, private_reference=None):
     folder = 'output/pdf' if private_reference else 'public'
     output = root / folder / 'Niketha-Thavaneswaran-CV.pdf'
     output.parent.mkdir(parents=True, exist_ok=True)
-    doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=40, rightMargin=40,
-                            topMargin=28, bottomMargin=28,
+    doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=38, rightMargin=38,
+                            topMargin=24, bottomMargin=24,
                             title='Niketha Thavaneswaran - Curriculum Vitae',
                             author='tniketha', subject='Computer Science curriculum vitae')
     doc.build(story)

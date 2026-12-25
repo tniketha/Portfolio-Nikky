@@ -186,7 +186,7 @@ export function About() {
           </div>
           <a
             className="button cv-button"
-            href={`${import.meta.env.BASE_URL}Niketha-Thavaneswaran-CV.pdf?v=20261218-layout`}
+            href={`${import.meta.env.BASE_URL}Niketha-Thavaneswaran-CV.pdf?v=20261218-font`}
             download
           >
             Download my CV <Download size={17} />
