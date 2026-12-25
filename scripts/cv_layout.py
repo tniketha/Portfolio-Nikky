@@ -50,7 +50,7 @@ def build_cv(root: Path, private_reference=None):
         'contact': ParagraphStyle('Contact', parent=body, fontSize=10, leading=13,
                                   alignment=TA_CENTER, spaceAfter=1),
         'heading': ParagraphStyle('Heading', parent=body, fontName='Helvetica-Bold',
-                                  spaceBefore=5, spaceAfter=2, keepWithNext=True),
+                                  spaceBefore=9, spaceAfter=2, keepWithNext=True),
         'meta': ParagraphStyle('Meta', parent=body, fontSize=9.5, leading=11,
                                textColor=colors.HexColor('#444444'), spaceAfter=2),
         'certificate': ParagraphStyle('Certificate', parent=body, fontSize=9.5, leading=11.5,
@@ -166,7 +166,7 @@ def build_cv(root: Path, private_reference=None):
     output = root / folder / 'Niketha-Thavaneswaran-CV.pdf'
     output.parent.mkdir(parents=True, exist_ok=True)
     doc = SimpleDocTemplate(str(output), pagesize=A4, leftMargin=38, rightMargin=38,
-                            topMargin=24, bottomMargin=24,
+                            topMargin=20, bottomMargin=20,
                             title='Niketha Thavaneswaran - Curriculum Vitae',
                             author='tniketha', subject='Computer Science curriculum vitae')
     doc.build(story)
