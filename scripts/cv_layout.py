@@ -40,7 +40,7 @@ def build_cv(root: Path, private_reference=None):
     reference = private_reference or (
         json.loads(reference_file.read_text(encoding='utf-8')) if reference_file.is_file() else None
     )
-    body = ParagraphStyle('Body', fontName='Helvetica', fontSize=10.5, leading=13,
+    body = ParagraphStyle('Body', fontName='Helvetica', fontSize=10, leading=12,
                           textColor=colors.HexColor('#171717'), spaceAfter=2)
     styles = {
         'body': body,
@@ -50,10 +50,10 @@ def build_cv(root: Path, private_reference=None):
         'contact': ParagraphStyle('Contact', parent=body, fontSize=9.5, leading=12,
                                   alignment=TA_CENTER, spaceAfter=1),
         'heading': ParagraphStyle('Heading', parent=body, fontName='Helvetica-Bold',
-                                  spaceBefore=7, spaceAfter=2, keepWithNext=True),
-        'meta': ParagraphStyle('Meta', parent=body, fontSize=9.5, leading=12,
+                                  spaceBefore=5, spaceAfter=2, keepWithNext=True),
+        'meta': ParagraphStyle('Meta', parent=body, fontSize=9, leading=11,
                                textColor=colors.HexColor('#444444'), spaceAfter=2),
-        'certificate': ParagraphStyle('Certificate', parent=body, fontSize=9.5, leading=11.5,
+        'certificate': ParagraphStyle('Certificate', parent=body, fontSize=9, leading=10.5,
                                       spaceAfter=0),
         'bullet': ParagraphStyle('Bullet', parent=body, leftIndent=10, bulletIndent=0,
                                  spaceAfter=2),
